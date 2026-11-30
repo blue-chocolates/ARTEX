@@ -102,8 +102,9 @@ export function MainContent({ children }: { children: ReactNode }) {
             <SearchDialog />
           </div>
           <div className="flex items-center gap-2">
+		    <span className="font-medium text-muted-foreground text-xs tabular-nums">release by: chocolate</span>
             {version && (
-              <span className="font-medium text-muted-foreground text-xs tabular-nums">{t("Version · {version}", { version })}</span>
+              <span className="font-medium text-muted-foreground text-xs tabular-nums">{t("version: {version}", { version })}</span>
             )}
             <LayoutControls />
             <ThemeSwitcher />
