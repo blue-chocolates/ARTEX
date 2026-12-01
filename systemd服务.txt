@@ -1,0 +1,24 @@
+# /etc/systemd/system/artex-chocolate.service
+
+[Unit]
+Description=ARTEX-chocolate
+After=network.target postgresql@18-main.service
+
+[Service]
+Type=simple
+User=root
+Environment=ARTEX_SANDBOX=off
+Environment=ARTEX_ALLOW_UNISOLATED=1
+ExecStart=/root/ARTEX/start.sh -addr 0.0.0.0:8787 -exec-uid -1 -exec-gid -1
+StandardOutput=truncate:/root/ARTEX/artex.log
+StandardError=inherit
+Restart=always
+KillMode=control-group
+
+[Install]
+WantedBy=multi-user.target
+
+
+
+# systemctl daemon-reload
+# systemctl enable artex

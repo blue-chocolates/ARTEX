@@ -9,7 +9,7 @@ export const APP_CONFIG = {
   version: packageJson.version,
   copyright: `© ${currentYear}, ARTEX.`,
   meta: {
-    title: t("ARTEX — Autonomous Penetration Testing Console"),
+    title: t("ARTEX - Chocolate"),
     description: t("Console for the LLM-driven autonomous penetration testing system"),
   },
 };
